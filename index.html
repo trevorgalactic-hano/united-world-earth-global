@@ -79,7 +79,7 @@ Strength through peace · <a href="https://unitedworldearth.com">unitedworldeart
       var cls = ["hl-r", "hl-w", "hl-b"][i % 3];
       var col = s.type === "OPINION" ? "Opinion · " : "";
       return '<article class="story"><p class="meta">' + esc(col + (s.category || "News")) + " · " + esc(s.date || "") + '</p>' +
-        '<h3><a style="color:' + ["#e0484f", "#ffffff", "#6ea8ff"][i % 3] + '" href="https://unitedworldearth.com/news.html#' + esc(s.id) + '">' + esc(s.headline) + "</a></h3>" +
+        '<h3><a style="color:' + ["#e0484f", "#ffffff", "#6ea8ff"][i % 3] + (i % 3 === 1 ? ';text-shadow:-1px 0 0 rgba(0,0,0,.6),1px 0 0 rgba(0,0,0,.6),0 -1px 0 rgba(0,0,0,.6),0 1px 0 rgba(0,0,0,.6)' : '') + '" href="https://unitedworldearth.com/news.html#' + esc(s.id) + '">' + esc(s.headline) + "</a></h3>" +
         "<p>" + esc(s.dek || "") + "</p></article>";
     }).join("");
   }).catch(function () {
